@@ -43,10 +43,10 @@ next-env.d.ts
 /src/generated/prisma
 
 # SQLite database (contains client data - back up separately)
-prisma/dev.db
-prisma/dev.db-shm
-prisma/dev.db-wal
-prisma/*.db-journal
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
 
 # Uploaded client documents (store and back up separately)
 /uploads/
